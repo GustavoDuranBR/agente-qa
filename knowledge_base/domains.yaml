@@ -1,0 +1,18 @@
+domains:
+  SST:
+    patterns:
+      - s-2240
+      - risco
+      - laudo
+      - perfil profissiográfico
+
+  PONTO:
+    patterns:
+      - recálculo
+      - ponto
+      - abono
+
+  CADASTRO:
+    patterns:
+      - cadastro
+      - manutenção

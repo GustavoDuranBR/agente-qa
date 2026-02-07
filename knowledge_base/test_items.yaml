@@ -1,0 +1,166 @@
+test_items:
+
+  # =========================
+  # VISUALIZAÇÃO E CONSISTÊNCIA
+  # =========================
+  - name: "Exibição correta de informações"
+    patterns:
+      - exibição
+      - visualiza
+      - mostra
+      - listagem
+      - tela
+      - não aparece
+      - não mostra
+      - divergência visual
+
+  - name: "Exibição correta de caracteres"
+    patterns:
+      - caracter
+      - inválid
+      - encoding
+      - acentua
+      - símbolo
+      - ilegível
+
+  # =========================
+  # DADOS, HISTÓRICO E VIGÊNCIA
+  # =========================
+  - name: "Validação de histórico e vigência de dados"
+    patterns:
+      - histórico
+      - vigente
+      - vigência
+      - data término
+      - data final
+      - data fim
+      - período vigente
+
+  - name: "Validação de datas e períodos"
+    patterns:
+      - data
+      - período
+      - intervalo
+      - início
+      - término
+      - sobreposição
+      - interseção
+
+  - name: "Persistência e integridade de dados"
+    patterns:
+      - não grava
+      - não salv
+      - não persiste
+      - inconsistente
+      - divergente
+      - duplicado
+
+  # =========================
+  # REGRAS DE NEGÓCIO
+  # =========================
+  - name: "Validação de regras de negócio"
+    patterns:
+      - regra
+      - critério
+      - condição
+      - cálculo
+      - validação
+      - comportamento incorreto
+      - deveria
+
+  # =========================
+  # SST — SEGURANÇA DO TRABALHO
+  # =========================
+  - name: "Validação de riscos ocupacionais"
+    patterns:
+      - risco
+      - agente nocivo
+      - exposição
+      - fator de risco
+      - ghe
+      - ghei
+
+  - name: "Validação de laudos e documentos ambientais"
+    patterns:
+      - laudo
+      - pgr
+      - ppra
+      - ltcat
+      - documento ambiental
+
+  - name: "Validação de EPIs e medidas de controle"
+    patterns:
+      - epi
+      - epc
+      - equipamento de proteção
+      - medida de controle
+
+  # =========================
+  # SMT — SAÚDE DO TRABALHO
+  # =========================
+  - name: "Validação de saúde ocupacional"
+    patterns:
+      - aso
+      - exame
+      - pcmso
+      - monitoramento da saúde
+      - apto
+      - inapto
+
+  - name: "Validação de exames ocupacionais"
+    patterns:
+      - admissional
+      - periódico
+      - retorno ao trabalho
+      - mudança de função
+      - demissional
+      - bateria de exames
+
+  # =========================
+  # EVENTOS LEGAIS / ESOCIAL
+  # =========================
+  - name: "Consistência de dados para eventos SST/eSocial"
+    patterns:
+      - esocial
+      - evento legal
+      - s-2210
+      - s-2220
+      - s-2240
+      - s-3000
+
+  # =========================
+  # INTEGRAÇÕES E REFLEXOS
+  # =========================
+  - name: "Impacto sistêmico e integrações"
+    patterns:
+      - integração
+      - reflexo
+      - não reflete
+      - divergência entre sistemas
+      - sincronização
+
+  - name: "Impacto em cadastros existentes"
+    patterns:
+      - impacto
+      - cadastro existente
+      - alteração afeta
+      - regressão
+
+  # =========================
+  # PROCESSAMENTO E EXECUÇÃO
+  # =========================
+  - name: "Validação de processamento e cálculos"
+    patterns:
+      - processamento
+      - cálculo
+      - recálculo
+      - execução
+      - erro ao processar
+
+  - name: "Tratamento de erros e mensagens"
+    patterns:
+      - erro
+      - mensagem
+      - exceção
+      - stacktrace
+      - falha

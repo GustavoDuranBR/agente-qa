@@ -1,0 +1,183 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "QA Senior Analysis Schema",
+  "type": "object",
+  "required": [
+    "issue_id",
+    "summary",
+    "critical_points",
+    "critical_analysis",
+    "test_cases",
+    "hidden_scenarios"
+  ],
+
+  "properties": {
+    "issue_id": {
+      "type": "string",
+      "minLength": 1
+    },
+
+    "summary": {
+      "type": "object",
+      "required": ["business_rule", "technical_change", "main_risk"],
+      "properties": {
+        "business_rule": {
+          "type": "string",
+          "minLength": 10
+        },
+        "technical_change": {
+          "type": "string",
+          "minLength": 10
+        },
+        "main_risk": {
+          "type": "string",
+          "minLength": 10
+        }
+      },
+      "additionalProperties": false
+    },
+
+    "critical_points": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["id", "description", "why_critical"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 3
+          },
+          "description": {
+            "type": "string",
+            "minLength": 10
+          },
+          "why_critical": {
+            "type": "string",
+            "minLength": 10
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+
+    "critical_analysis": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["critical_point_id", "risk", "validations"],
+        "properties": {
+          "critical_point_id": {
+            "type": "string",
+            "minLength": 3
+          },
+          "risk": {
+            "type": "string",
+            "minLength": 10
+          },
+          "validations": {
+            "type": "object",
+            "minProperties": 1,
+            "properties": {
+              "payload": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "api_response": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "persistence": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "logs": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "reprocessing": {
+                "type": "array",
+                "items": { "type": "string" }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+
+    "test_cases": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "type",
+          "scenario",
+          "preconditions",
+          "steps",
+          "final_validation"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 3
+          },
+          "type": {
+            "type": "string",
+            "enum": ["positivo", "negativo", "regressao", "integracao"]
+          },
+          "scenario": {
+            "type": "string",
+            "minLength": 10
+          },
+          "preconditions": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string" }
+          },
+          "steps": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["action", "expected_result"],
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "minLength": 5
+                },
+                "expected_result": {
+                  "type": "string",
+                  "minLength": 5
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "final_validation": {
+            "type": "string",
+            "minLength": 10
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+
+    "hidden_scenarios": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 10
+      }
+    }
+  },
+
+  "additionalProperties": false
+}

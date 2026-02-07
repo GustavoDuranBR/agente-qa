@@ -1,0 +1,162 @@
+risks:
+
+  # =========================
+  # RISCOS LEGAIS E REGULATÓRIOS
+  # =========================
+  - name: "Risco de não conformidade legal ou normativa"
+    patterns:
+      - norma
+      - legislação
+      - lei
+      - nr-
+      - portaria
+      - esocial
+      - evento legal
+      - s-2210
+      - s-2220
+      - s-2240
+      - s-3000
+
+  - name: "Risco de envio incorreto ao eSocial"
+    patterns:
+      - esocial
+      - rejeição
+      - retorno
+      - erro no envio
+      - evento rejeitado
+      - inconsistência no evento
+
+  # =========================
+  # RISCOS DE SAÚDE OCUPACIONAL (SMT)
+  # =========================
+  - name: "Risco à saúde do trabalhador"
+    patterns:
+      - aso
+      - exame
+      - pcmso
+      - inapto
+      - apto com restrição
+      - monitoramento da saúde
+
+  - name: "Risco de histórico médico incorreto"
+    patterns:
+      - histórico médico
+      - exame anterior
+      - registro médico
+      - laudo médico
+      - inconsistência médica
+
+  # =========================
+  # RISCOS DE SEGURANÇA DO TRABALHO (SST)
+  # =========================
+  - name: "Risco de exposição ocupacional incorreta"
+    patterns:
+      - risco
+      - agente nocivo
+      - exposição
+      - fator de risco
+      - ghe
+      - ghei
+
+  - name: "Risco de laudo ambiental inconsistente"
+    patterns:
+      - laudo
+      - pgr
+      - ppra
+      - ltcat
+      - documento ambiental
+
+  - name: "Risco de controle inadequado de EPI/EPC"
+    patterns:
+      - epi
+      - epc
+      - equipamento de proteção
+      - entrega de epi
+      - controle de epi
+
+  # =========================
+  # RISCOS DE DADOS E HISTÓRICO
+  # =========================
+  - name: "Inconsistência de histórico e vigência de dados"
+    patterns:
+      - histórico
+      - vigente
+      - vigência
+      - data término
+      - data final
+      - data fim
+      - período incorreto
+
+  - name: "Inconsistência de datas e períodos"
+    patterns:
+      - data incorreta
+      - período inválido
+      - sobreposição
+      - interseção
+      - intervalo inválido
+
+  - name: "Inconsistência de dados por problema de encoding"
+    patterns:
+      - caracter inválido
+      - encoding
+      - acentuação
+      - símbolo inválido
+      - texto ilegível
+
+  # =========================
+  # RISCOS FUNCIONAIS E OPERACIONAIS
+  # =========================
+  - name: "Possível inconsistência funcional"
+    patterns:
+      - erro
+      - falha
+      - incorreto
+      - errado
+      - não funciona
+      - não apresenta
+      - comportamento inesperado
+
+  - name: "Risco de regressão funcional"
+    patterns:
+      - impacto
+      - regressão
+      - alteração afeta
+      - deixou de funcionar
+      - após atualização
+
+  - name: "Risco de processamento ou cálculo incorreto"
+    patterns:
+      - processamento
+      - cálculo
+      - recálculo
+      - erro ao processar
+      - falha no cálculo
+
+  # =========================
+  # RISCOS DE INTEGRAÇÃO
+  # =========================
+  - name: "Risco de inconsistência em integrações"
+    patterns:
+      - integração
+      - não reflete
+      - divergência entre sistemas
+      - sincronização
+      - integração falhou
+
+  # =========================
+  # RISCOS OPERACIONAIS E DE AUDITORIA
+  # =========================
+  - name: "Risco de falta de rastreabilidade"
+    patterns:
+      - sem rastreabilidade
+      - não registra
+      - log inexistente
+      - histórico ausente
+
+  - name: "Risco de impacto em auditoria ou fiscalização"
+    patterns:
+      - auditoria
+      - fiscalização
+      - passivo
+      - multa
+      - penalidade
